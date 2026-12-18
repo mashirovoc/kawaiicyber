@@ -1,0 +1,18 @@
+/dev/target
+/dev/scores
+/release/kawaiicyber
+
+# Local dependencies and generated files
+node_modules/
+target/
+.astro/
+.wrangler/
+.gradle/
+.hallmark/
+.claude/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+desktop.ini
+Thumbs.db

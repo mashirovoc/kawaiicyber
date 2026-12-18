@@ -1,0 +1,21 @@
+[package]
+name = "kawaiicyber"
+version = "0.1.0"
+edition = "2024"
+default-run = "kawaiicyber"
+
+[dependencies]
+discord-rich-presence = "1.1.0"
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png"] }
+libloading = "0.9.1"
+macroquad = "0.4.16"
+mp4 = "0.14.0"
+rfd = "0.18.0"
+rodio = { version = "0.23.0", default-features = false, features = ["playback", "symphonia-aac", "symphonia-isomp4", "symphonia-mp3", "vorbis"] }
+rustfft = "6.4.1"
+ureq = "2"
+windows = { version = "0.101.0", features = ["Win32_System_SystemInformation", "Win32_Media_MediaFoundation", "Win32_System_Com", "Win32_Foundation", "Win32_System_Variant", "Win32_System_Com_StructuredStorage", "Win32_UI_WindowsAndMessaging", "Win32_Graphics_Gdi", "Win32_UI_Shell"] }
+zip = { version = "9.9.0", default-features = false, features = ["deflate"] }
+
+[build-dependencies]
+embed-resource = "3.0.12"
